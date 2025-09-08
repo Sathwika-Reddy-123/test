@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <title>Flip Name Animation</title>
+    <style>
+body{display:flex;justify_content:center;align-items:center;height:100vh;background:blue}
+
+h1{front-size:50px;color:pink;display:inline-block;transition:transform 0.8s ease,color 0.5s ease;transform-style:preserve-3d;cursor:pink}
+
+h1:over{transform:rotaterY(360deg);color:red}
+</style>
+</html>
+<body>
+    <h1>Welcome to HTML</h1>
+</body>
+</html>
+
